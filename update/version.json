@@ -1,23 +1,23 @@
 {
   "beta": {
-    "versionName": "0.2.24-beta",
-    "versionCode": 26,
-    "tag": "v0.2.24-beta",
-    "publishedAt": "2026-12-25",
-    "notes": "אזור אישי חדש באתר: אפשר לצמד את המכשיר לחשבון, לאתר את מיקומו, לקבל שיחת טלפון אם הוא זז בשעות שהגדרתם, ולבקש הסרה של השני שבילין מרחוק.\n\nשיחת ההתראה על תזוזה בלילה תומכת עכשיו בעד שלושה חלונות זמן נפרדים.\n\nשיפורים ותיקונים נוספים מתחת למכסה המנוע.",
+    "versionName": "0.2.25-beta",
+    "versionCode": 27,
+    "tag": "v0.2.25-beta",
+    "publishedAt": "2026-12-28",
+    "notes": "- יומן האבחון רושם עכשיו פעם בדקה גם את מצב המכשיר: זיכרון, חום ומהירות התגובה. זה נועד לעזור לנו למצוא למה יש מולטימדיות שנתקעות באמצע נסיעה. התקלה עצמה עדיין לא תוקנה.\n- האפליקציה מוצגת מימין לשמאל גם כשהמכשיר מוגדר בשפה אחרת.\n- אשף ההתקנה מותאם יותר למסכים רחבים ונמוכים.",
     "certSha256": "99f0dae6561aa97c143f9fee4ae7abadf006bc2f268bc23165e850e8b108c539",
     "apks": {
       "arm64-v8a": {
         "path": "/apk/beta/ShaniShvilin-arm64-v8a.apk",
-        "sha256": "0c12a77d2397d1a3271d6ed43dffa10f06172879402461563f9db6039994577f",
-        "size": 25763336
+        "sha256": "09fa2fc506588d6d88aae87851e080b6aa74af4229736c7fc603f5b9378e38a8",
+        "size": 25779720
       },
       "armeabi-v7a": {
         "path": "/apk/beta/ShaniShvilin-armeabi-v7a.apk",
-        "sha256": "325727ad63bab19946c7197afba854a72830c0b042561f9904a74cf716f60e4a",
-        "size": 24944838
+        "sha256": "23d18803df6658a50e5743d2e9e32f6e03ae662999c7bb44a7aa23cc3bf6f82b",
+        "size": 24961222
       }
     },
-    "universalUrl": "https://github.com/abaye123/shani-shvilin-releases/releases/download/v0.2.24-beta/ShaniShvilin-0.2.24-beta-universal.apk"
+    "universalUrl": "https://github.com/abaye123/shani-shvilin-releases/releases/download/v0.2.25-beta/ShaniShvilin-0.2.25-beta-universal.apk"
   }
 }
